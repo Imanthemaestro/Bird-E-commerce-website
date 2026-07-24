@@ -1,0 +1,78 @@
+body{
+    font-family: Roboto Slab; 
+    padding: 0;
+    margin: 0;
+    height: 1000px;
+    cursor: pointer;
+}
+
+nav{
+    background-color: rgb(104, 87, 90);
+    color: white;
+    padding: 20px 50px;
+    border: 2px solid ;
+}
+
+.navTop{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid black;
+}
+  
+.logo{
+    width: 80px;
+    border-radius: 40px;
+}
+
+.searchIcon{
+    width: 20px;
+    height: 20px;
+}
+
+.search{
+    display: flex;
+    align-items: center;
+    background-color: gray;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.searchInput{
+    border: none;
+    background-color: transparent ;
+}
+
+.searchInput::placeholder{
+    color: lightgray;
+}
+
+.span_up_Text{
+    font-size: 20px;
+    border-bottom: 2px solid green;
+
+}
+
+.navBottom{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+.menuItem{
+    margin-right: 50px;
+    color: rgb(231, 174, 29);
+    font-weight: 400;
+}
+
+.sliderImg{
+    width: 400px;
+}
+
+.slider{
+    background: url(img/sky\ background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
